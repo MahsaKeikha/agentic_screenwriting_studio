@@ -16,5 +16,5 @@ jobs:
       - run: pip install pytest ruff
       - run: ruff check . --select E9,F63,F7,F82
       - run: python -m pytest -q
-      - run: python evals/held_out.py
+      - run: python -m evals.held_out
       - run: python run.py
